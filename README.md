@@ -49,6 +49,7 @@ A custom Home Assistant integration that tracks your [eMile](https://www.emileps
 - An eMile parcel and its tracking code (`EM`, 12 digits, `CA`) from the
   shipping confirmation or the carrier's tracking notice — no account needed
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Marketplace (recommended)
@@ -64,6 +65,7 @@ Or click the button below to open it directly in the Marketplace:
 ### Manual
 
 Copy `custom_components/emile` into your `config/custom_components/` folder and restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
